@@ -1,12 +1,12 @@
 {
-    "version": "2.4.2",
+    "version": "2.5.0",
     "description": "A modern terminal emulator for developers",
     "homepage": "https://oxideterm.app",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v2.4.2/OxideTerm_2.4.2_windows_x64-setup.exe#/dl.7z",
-            "hash": "1459db7bbfc52bb7e2d52433837fa6c7248286a1e720bd69720775293e1f022d"
+            "url": "https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v2.5.0/OxideTerm_2.5.0_windows_x64-setup.exe#/dl.7z",
+            "hash": "d6047b784ce8ea91e16b5aa54d8398b99fb8bb2c718e76acec5350761b72fbff"
         }
     },
     "shortcuts": [
