@@ -1,5 +1,5 @@
 {
-    "version": "1.5.23",
+    "version": "1.5.24",
     "description": "Antigravity CLI - AI agent runtime manager",
     "homepage": "https://github.com/google-antigravity/antigravity-cli",
     "license": "MIT",
@@ -10,11 +10,11 @@
     "architecture": {
         "64bit": {
             "url": "https://antigravity-cli-auto-updater-974169037036.us-central1.run.app/manifests/windows_amd64.json",
-            "hash": "9b718b477bcb13a83e4e97bbbeefd65bb382696b8b18dff70c1ff143791d5f4e"
+            "hash": "93ffaf47f773c42ad46fa8a3260c146bfe4fa1989c69fe14bc4e6c27b4e953b2"
         },
         "arm64": {
             "url": "https://antigravity-cli-auto-updater-974169037036.us-central1.run.app/manifests/windows_arm64.json",
-            "hash": "605429554fa6d812a8ef3f52ce7df66764e6febbc5ec126d10ea3f289aa9eaf1"
+            "hash": "3c72ea25732bc1fd91d686f09a409087acffae34e5859c92292a41da21fbd9ce"
         }
     },
     "pre_install": [
