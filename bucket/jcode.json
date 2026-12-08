@@ -1,12 +1,12 @@
 {
-    "version": "1.4.0",
+    "version": "1.5.0",
     "description": "A fast, secure, and intelligent code snippet manager",
     "homepage": "https://github.com/1jehuang/jcode",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/1jehuang/jcode/releases/download/v1.4.0/jcode-windows-x86_64.exe#/jcode.exe",
-            "hash": "ddedac1102d1ac3228ade85cef5ec6cf13e7b7e53b023b44f2617d27d052bb16"
+            "url": "https://github.com/1jehuang/jcode/releases/download/v1.5.0/jcode-windows-x86_64.exe#/jcode.exe",
+            "hash": "05935d02a00282775f21f1132211bd034acea3d2740e7af43313ba456624f4d5"
         }
     },
     "bin": "jcode.exe",
