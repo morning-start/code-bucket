@@ -1,12 +1,12 @@
 {
-    "version": "2.1.340",
+    "version": "2.1.341",
     "description": "Agentic coding assistant by Anthropic — write, edit, debug, and explore your codebase in your terminal",
     "homepage": "https://code.claude.com",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://downloads.claude.ai/claude-code-releases/2.1.340/win32-x64/claude.exe#/claude.exe",
-            "hash": "6466721a0dc2f6829ae84018084f825e8ea91c24b6a98b22e64fd85cbbaa2a6b"
+            "url": "https://downloads.claude.ai/claude-code-releases/2.1.341/win32-x64/claude.exe#/claude.exe",
+            "hash": "80d2f1b12bd1934b9f288bed736e910388289075671e373a6dbfd6ae5aa1c806"
         }
     },
     "bin": "claude.exe",
