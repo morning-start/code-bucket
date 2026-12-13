@@ -1,12 +1,12 @@
 {
-    "version": "0.6.79",
+    "version": "0.6.80",
     "description": "Open-source, lightweight, cross-platform database client. Supports MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, ClickHouse, SQL Server",
     "homepage": "https://github.com/t8y2/dbx",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/t8y2/dbx/releases/download/v0.6.79/DBX_0.6.79_x64-setup.exe#/dl.7z",
-            "hash": "5dd7bcb2892da4d7a6c93644ee0dae5f0234dc5cd57e464b45afd7e7253d3792"
+            "url": "https://github.com/t8y2/dbx/releases/download/v0.6.80/DBX_0.6.80_x64-setup.exe#/dl.7z",
+            "hash": "b2e7f21c333c4b7e4f8d08947ebc58695a3aa7ba9273b391ebf4300f505ba29d"
         }
     },
     "shortcuts": [
