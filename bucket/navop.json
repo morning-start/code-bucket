@@ -1,10 +1,10 @@
 {
-    "version": "0.28.0",
+    "version": "0.28.1",
     "description": "Unified multi-protocol DevOps & database client (SQL/Redis/SSH/RDP + AI chat)",
     "homepage": "https://github.com/feigeCode/navop",
     "license": "Apache-2.0",
-    "url": "https://github.com/feigeCode/navop/releases/download/v0.28.0/navop-x86_64-pc-windows-msvc.zip",
-    "hash": "a1f267205ce87a0d0923933765b1a864bec783df0b1e8a09f18ab120225b7edc",
+    "url": "https://github.com/feigeCode/navop/releases/download/v0.28.1/navop-x86_64-pc-windows-msvc.zip",
+    "hash": "1df9f8012a341c19503f16a16717c56a43cfb83ecec26ef44e3f3af2549c3ae2",
     "bin": "navop.exe",
     "shortcuts": [
         [
