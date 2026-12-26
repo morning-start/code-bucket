@@ -1,12 +1,12 @@
 {
-    "version": "0.11.8",
+    "version": "0.11.9",
     "description": "A fast all-in-one toolkit that augments Node.js instead of replacing it",
     "homepage": "https://nubjs.com/docs",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nubjs/nub/releases/download/v0.11.8/nub-win32-x64.zip#/nub.zip",
-            "hash": "cf538afa2c14fa8a361cdc550a45e086e83dcb2b51ef3a2ee50d6b970253adbf"
+            "url": "https://github.com/nubjs/nub/releases/download/v0.11.9/nub-win32-x64.zip#/nub.zip",
+            "hash": "9eba02ef515151e1038cc928b744389384305af643ff47317e265a7cdafb1ade"
         }
     },
     "bin": [
